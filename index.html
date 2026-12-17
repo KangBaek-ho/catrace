@@ -63,6 +63,7 @@
 <div id="slide" class="abtn">슬라이딩</div>
 <div id="jump" class="abtn">점프</div>
 
+<script>/* FunGames shared nickname */(function(){var K='fungames_nickname',n='';try{n=new URLSearchParams(location.search).get('nick')||'';}catch(e){}if(!n){try{n=localStorage.getItem(K)||'';}catch(e){}}n=String(n).replace(/[<>&"'`]/g,'').replace(/\s+/g,' ').trim().slice(0,12);window.FG_NICK=n;if(!n)return;try{localStorage.setItem(K,n);localStorage.setItem('catName',n.slice(0,10));}catch(e){}})();</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (() => {
